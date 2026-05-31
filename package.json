@@ -48,6 +48,8 @@
     "test:report": "ts-node ./scripts/env.ts && npm run test -- --coverage .",
     "tauri": "ts-node ./scripts/env.ts && tauri",
     "schema-generate": "ts-node ./scripts/env.ts && node ./setup.js",
+    "test:visual": "npm run build && playwright test",
+    "test:visual:update": "npm run build && playwright test --update-snapshots",
     "lint": "eslint ./src --ext ts,js,tsx,jsx --max-warnings=0 && prettier -c .",
     "lint:fix": "eslint ./src --fix --ext ts,js,tsx,jsx && prettier --write .",
     "prettier": "prettier --write .",
@@ -73,6 +75,7 @@
   },
   "devDependencies": {
     "@craco/craco": "^7.1.0",
+    "@playwright/test": "1.60.0",
     "@testing-library/jest-dom": "^5.17.0",
     "@testing-library/react": "^12.1.5",
     "@testing-library/user-event": "^13.5.0",

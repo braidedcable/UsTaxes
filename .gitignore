@@ -8,6 +8,13 @@
 # testing
 /coverage
 
+# Playwright visual-regression runtime artifacts (baselines under
+# e2e/__screenshots__ ARE committed and must not be ignored).
+/test-results
+/playwright-report
+/blob-report
+/playwright/.cache
+
 # production
 /build
 
