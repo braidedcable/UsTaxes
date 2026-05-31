@@ -8,6 +8,11 @@
 # testing
 /coverage
 
+# Playwright visual-regression runtime artifacts
+/test-results
+/playwright-report
+/blob-report
+
 # production
 /build
 
