@@ -1,0 +1,3133 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Rendered-form snapshots (major forms/components) EstimatedTaxes renders a stable DOM 1`] = `
+<div>
+  <form
+    tabindex="-1"
+  >
+    <h2>
+      Estimated Taxes
+    </h2>
+    <p>
+      Did you already make payments towards your 
+      Y2025
+       taxes this year or last year?
+    </p>
+    <div
+      class="makeStyles-buttonList-26"
+    >
+      <button
+        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedSecondary"
+        tabindex="0"
+        type="button"
+      >
+        <span
+          class="MuiButton-label"
+        >
+          Add
+        </span>
+        <span
+          class="MuiTouchRipple-root"
+        />
+      </button>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+`;
+
+exports[`Rendered-form snapshots (major forms/components) F1098eInfo renders a stable DOM 1`] = `
+<div>
+  <form
+    tabindex="-1"
+  >
+    <h2>
+      1098-E Information
+    </h2>
+    <ul
+      class="MuiList-root MuiList-dense MuiList-padding"
+    >
+      <div>
+        <li
+          class="MuiListItem-container"
+        >
+          <div
+            class="MuiListItem-root MuiListItem-dense MuiListItem-gutters MuiListItem-secondaryAction"
+          >
+            <div
+              class="MuiListItemIcon-root"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"
+                />
+              </svg>
+            </div>
+            <div
+              class="MuiListItemText-root MuiListItemText-dense MuiListItemText-multiline"
+            >
+              <span
+                class="MuiTypography-root MuiListItemText-primary MuiTypography-body2 MuiTypography-displayBlock"
+              >
+                <strong>
+                  Sallie
+                </strong>
+              </span>
+              <p
+                class="MuiTypography-root MuiListItemText-secondary MuiTypography-body2 MuiTypography-colorTextSecondary MuiTypography-displayBlock"
+              >
+                <span
+                  class="makeStyles-positive-23"
+                >
+                    $1,200
+                </span>
+              </p>
+            </div>
+            <div
+              class="MuiListItemIcon-root"
+            >
+              <button
+                aria-label="edit"
+                class="MuiButtonBase-root MuiIconButton-root MuiIconButton-edgeEnd"
+                tabindex="0"
+                type="button"
+              >
+                <span
+                  class="MuiIconButton-label"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="MuiSvgIcon-root"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34a.9959.9959 0 00-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"
+                    />
+                  </svg>
+                </span>
+                <span
+                  class="MuiTouchRipple-root"
+                />
+              </button>
+            </div>
+          </div>
+          <div
+            class="MuiListItemSecondaryAction-root"
+          >
+            <button
+              aria-label="delete"
+              class="MuiButtonBase-root MuiIconButton-root MuiIconButton-edgeEnd"
+              tabindex="0"
+              type="button"
+            >
+              <span
+                class="MuiIconButton-label"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z"
+                  />
+                </svg>
+              </span>
+              <span
+                class="MuiTouchRipple-root"
+              />
+            </button>
+          </div>
+        </li>
+      </div>
+    </ul>
+    <div
+      class="makeStyles-buttonList-25"
+    >
+      <button
+        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedSecondary"
+        tabindex="0"
+        type="button"
+      >
+        <span
+          class="MuiButton-label"
+        >
+          Add
+        </span>
+        <span
+          class="MuiTouchRipple-root"
+        />
+      </button>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+`;
+
+exports[`Rendered-form snapshots (major forms/components) F1099Info renders a stable DOM 1`] = `
+<div>
+  <form
+    tabindex="-1"
+  >
+    <h2>
+      1099 Information
+    </h2>
+    <ul
+      class="MuiList-root MuiList-dense MuiList-padding"
+    >
+      <div>
+        <li
+          class="MuiListItem-container"
+        >
+          <div
+            class="MuiListItem-root MuiListItem-dense MuiListItem-gutters MuiListItem-secondaryAction"
+          >
+            <div
+              class="MuiListItemIcon-root"
+            >
+              <span
+                aria-hidden="true"
+                class="material-icons MuiIcon-root"
+                style="line-height: 1;"
+                title="1099-INT"
+              >
+                INT
+              </span>
+            </div>
+            <div
+              class="MuiListItemText-root MuiListItemText-dense MuiListItemText-multiline"
+            >
+              <span
+                class="MuiTypography-root MuiListItemText-primary MuiTypography-body2 MuiTypography-displayBlock"
+              >
+                <strong>
+                  Big Bank
+                </strong>
+              </span>
+              <p
+                class="MuiTypography-root MuiListItemText-secondary MuiTypography-body2 MuiTypography-colorTextSecondary MuiTypography-displayBlock"
+              >
+                <span
+                  class="makeStyles-positive-9"
+                >
+                    $350
+                </span>
+              </p>
+            </div>
+            <div
+              class="MuiListItemIcon-root"
+            >
+              <button
+                aria-label="edit"
+                class="MuiButtonBase-root MuiIconButton-root MuiIconButton-edgeEnd"
+                tabindex="0"
+                type="button"
+              >
+                <span
+                  class="MuiIconButton-label"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="MuiSvgIcon-root"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34a.9959.9959 0 00-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"
+                    />
+                  </svg>
+                </span>
+                <span
+                  class="MuiTouchRipple-root"
+                />
+              </button>
+            </div>
+          </div>
+          <div
+            class="MuiListItemSecondaryAction-root"
+          >
+            <button
+              aria-label="delete"
+              class="MuiButtonBase-root MuiIconButton-root MuiIconButton-edgeEnd"
+              tabindex="0"
+              type="button"
+            >
+              <span
+                class="MuiIconButton-label"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z"
+                  />
+                </svg>
+              </span>
+              <span
+                class="MuiTouchRipple-root"
+              />
+            </button>
+          </div>
+        </li>
+      </div>
+    </ul>
+    <div
+      class="makeStyles-buttonList-11"
+    >
+      <button
+        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedSecondary"
+        tabindex="0"
+        type="button"
+      >
+        <span
+          class="MuiButton-label"
+        >
+          Add
+        </span>
+        <span
+          class="MuiTouchRipple-root"
+        />
+      </button>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+`;
+
+exports[`Rendered-form snapshots (major forms/components) HealthSavingsAccounts renders a stable DOM 1`] = `
+<div>
+  <form
+    tabindex="-1"
+  >
+    <h2>
+      Health Savings Accounts (HSA)
+    </h2>
+    <div
+      class="makeStyles-buttonList-27"
+    >
+      <button
+        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedSecondary"
+        tabindex="0"
+        type="button"
+      >
+        <span
+          class="MuiButton-label"
+        >
+          Add
+        </span>
+        <span
+          class="MuiTouchRipple-root"
+        />
+      </button>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+`;
+
+exports[`Rendered-form snapshots (major forms/components) IRA renders a stable DOM 1`] = `
+<div>
+  <form
+    tabindex="-1"
+  >
+    <h2>
+      Individual Retirement Arrangements (IRA)
+    </h2>
+    <div
+      class="makeStyles-buttonList-28"
+    >
+      <button
+        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedSecondary"
+        tabindex="0"
+        type="button"
+      >
+        <span
+          class="MuiButton-label"
+        >
+          Add
+        </span>
+        <span
+          class="MuiTouchRipple-root"
+        />
+      </button>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+`;
+
+exports[`Rendered-form snapshots (major forms/components) ItemizedDeductions renders a stable DOM 1`] = `
+<div>
+  <form
+    tabindex="-1"
+  >
+    <p>
+      If you do not wish to itemize, you can skip this form. The itemized deductions will only be used if they result in a higher deduction than the standard deduction.
+    </p>
+    <h2>
+      Itemized Deduction Information
+    </h2>
+    <div>
+      <p>
+        Medical and Dental Expenses
+      </p>
+      <div
+        class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+      >
+        <div
+          class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+        >
+          <div
+            class="MuiFormControl-root MuiTextField-root makeStyles-root-18 MuiFormControl-fullWidth"
+            inputmode="numeric"
+          >
+            <label
+              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled"
+              data-shrink="true"
+              for="medicalAndDental"
+              id="medicalAndDental-label"
+            >
+              Medical and Dental Expenses
+            </label>
+            <div
+              class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedStart MuiFilledInput-adornedStart"
+            >
+              <div
+                class="MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-filled"
+              >
+                <p
+                  class="MuiTypography-root MuiTypography-body1 MuiTypography-colorTextSecondary"
+                >
+                  $
+                </p>
+              </div>
+              <input
+                aria-invalid="false"
+                class="MuiInputBase-input MuiFilledInput-input MuiInputBase-inputAdornedStart MuiFilledInput-inputAdornedStart"
+                id="medicalAndDental"
+                name="medicalAndDental"
+                type="text"
+                value=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <p>
+        Taxes You Paid
+      </p>
+      <div
+        class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+      >
+        <div
+          class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+        >
+          <div
+            class="MuiFormControl-root MuiTextField-root makeStyles-root-18 MuiFormControl-fullWidth"
+            inputmode="numeric"
+          >
+            <label
+              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled"
+              data-shrink="true"
+              for="stateAndLocalTaxes"
+              id="stateAndLocalTaxes-label"
+            >
+              State and Local Taxes
+            </label>
+            <div
+              class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedStart MuiFilledInput-adornedStart"
+            >
+              <div
+                class="MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-filled"
+              >
+                <p
+                  class="MuiTypography-root MuiTypography-body1 MuiTypography-colorTextSecondary"
+                >
+                  $
+                </p>
+              </div>
+              <input
+                aria-invalid="false"
+                class="MuiInputBase-input MuiFilledInput-input MuiInputBase-inputAdornedStart MuiFilledInput-inputAdornedStart"
+                id="stateAndLocalTaxes"
+                name="stateAndLocalTaxes"
+                type="text"
+                value=""
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+        >
+          <fieldset
+            class="MuiFormControl-root"
+          >
+            <div
+              class="MuiFormGroup-root"
+            >
+              <label
+                class="MuiFormControlLabel-root"
+              >
+                <span
+                  aria-disabled="false"
+                  class="MuiButtonBase-root MuiIconButton-root PrivateSwitchBase-root-19 MuiCheckbox-root MuiCheckbox-colorPrimary MuiIconButton-colorPrimary"
+                >
+                  <span
+                    class="MuiIconButton-label"
+                  >
+                    <input
+                      class="PrivateSwitchBase-input-22"
+                      data-indeterminate="false"
+                      name="isSalesTax"
+                      type="checkbox"
+                      value="false"
+                    />
+                    <svg
+                      aria-hidden="true"
+                      class="MuiSvgIcon-root"
+                      focusable="false"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M19 5v14H5V5h14m0-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"
+                      />
+                    </svg>
+                  </span>
+                  <span
+                    class="MuiTouchRipple-root"
+                  />
+                </span>
+                <span
+                  class="MuiTypography-root MuiFormControlLabel-label MuiTypography-body1"
+                >
+                   If you elect to include general sales taxes instead of income taxes, check this box
+                </span>
+              </label>
+            </div>
+          </fieldset>
+        </div>
+        <div
+          class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+        >
+          <div
+            class="MuiFormControl-root MuiTextField-root makeStyles-root-18 MuiFormControl-fullWidth"
+            inputmode="numeric"
+          >
+            <label
+              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled"
+              data-shrink="true"
+              for="stateAndLocalRealEstateTaxes"
+              id="stateAndLocalRealEstateTaxes-label"
+            >
+              State and Local Real Estate Taxes
+            </label>
+            <div
+              class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedStart MuiFilledInput-adornedStart"
+            >
+              <div
+                class="MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-filled"
+              >
+                <p
+                  class="MuiTypography-root MuiTypography-body1 MuiTypography-colorTextSecondary"
+                >
+                  $
+                </p>
+              </div>
+              <input
+                aria-invalid="false"
+                class="MuiInputBase-input MuiFilledInput-input MuiInputBase-inputAdornedStart MuiFilledInput-inputAdornedStart"
+                id="stateAndLocalRealEstateTaxes"
+                name="stateAndLocalRealEstateTaxes"
+                type="text"
+                value=""
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+        >
+          <div
+            class="MuiFormControl-root MuiTextField-root makeStyles-root-18 MuiFormControl-fullWidth"
+            inputmode="numeric"
+          >
+            <label
+              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled"
+              data-shrink="true"
+              for="stateAndLocalPropertyTaxes"
+              id="stateAndLocalPropertyTaxes-label"
+            >
+              State and Local Personal Property Taxes
+            </label>
+            <div
+              class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedStart MuiFilledInput-adornedStart"
+            >
+              <div
+                class="MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-filled"
+              >
+                <p
+                  class="MuiTypography-root MuiTypography-body1 MuiTypography-colorTextSecondary"
+                >
+                  $
+                </p>
+              </div>
+              <input
+                aria-invalid="false"
+                class="MuiInputBase-input MuiFilledInput-input MuiInputBase-inputAdornedStart MuiFilledInput-inputAdornedStart"
+                id="stateAndLocalPropertyTaxes"
+                name="stateAndLocalPropertyTaxes"
+                type="text"
+                value=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <p>
+        Interest You Paid
+      </p>
+      <div
+        class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+      >
+        <div
+          class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+        >
+          <div
+            class="MuiFormControl-root MuiTextField-root makeStyles-root-18 MuiFormControl-fullWidth"
+            inputmode="numeric"
+          >
+            <label
+              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled"
+              data-shrink="true"
+              for="interest8a"
+              id="interest8a-label"
+            >
+              Home mortgage interest and points reported to you on Form 1098
+            </label>
+            <div
+              class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedStart MuiFilledInput-adornedStart"
+            >
+              <div
+                class="MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-filled"
+              >
+                <p
+                  class="MuiTypography-root MuiTypography-body1 MuiTypography-colorTextSecondary"
+                >
+                  $
+                </p>
+              </div>
+              <input
+                aria-invalid="false"
+                class="MuiInputBase-input MuiFilledInput-input MuiInputBase-inputAdornedStart MuiFilledInput-inputAdornedStart"
+                id="interest8a"
+                name="interest8a"
+                type="text"
+                value=""
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+        >
+          <div
+            class="MuiFormControl-root MuiTextField-root makeStyles-root-18 MuiFormControl-fullWidth"
+            inputmode="numeric"
+          >
+            <label
+              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled"
+              data-shrink="true"
+              for="interest8b"
+              id="interest8b-label"
+            >
+              Home mortgage interest not reported to you on Form 1098
+            </label>
+            <div
+              class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedStart MuiFilledInput-adornedStart"
+            >
+              <div
+                class="MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-filled"
+              >
+                <p
+                  class="MuiTypography-root MuiTypography-body1 MuiTypography-colorTextSecondary"
+                >
+                  $
+                </p>
+              </div>
+              <input
+                aria-invalid="false"
+                class="MuiInputBase-input MuiFilledInput-input MuiInputBase-inputAdornedStart MuiFilledInput-inputAdornedStart"
+                id="interest8b"
+                name="interest8b"
+                type="text"
+                value=""
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+        >
+          <div
+            class="MuiFormControl-root MuiTextField-root makeStyles-root-18 MuiFormControl-fullWidth"
+            inputmode="numeric"
+          >
+            <label
+              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled"
+              data-shrink="true"
+              for="interest8c"
+              id="interest8c-label"
+            >
+              Points not reported to you on Form 1098
+            </label>
+            <div
+              class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedStart MuiFilledInput-adornedStart"
+            >
+              <div
+                class="MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-filled"
+              >
+                <p
+                  class="MuiTypography-root MuiTypography-body1 MuiTypography-colorTextSecondary"
+                >
+                  $
+                </p>
+              </div>
+              <input
+                aria-invalid="false"
+                class="MuiInputBase-input MuiFilledInput-input MuiInputBase-inputAdornedStart MuiFilledInput-inputAdornedStart"
+                id="interest8c"
+                name="interest8c"
+                type="text"
+                value=""
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+        >
+          <div
+            class="MuiFormControl-root MuiTextField-root makeStyles-root-18 MuiFormControl-fullWidth"
+            inputmode="numeric"
+          >
+            <label
+              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled"
+              data-shrink="true"
+              for="interest8d"
+              id="interest8d-label"
+            >
+              Mortgage insurance premiums
+            </label>
+            <div
+              class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedStart MuiFilledInput-adornedStart"
+            >
+              <div
+                class="MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-filled"
+              >
+                <p
+                  class="MuiTypography-root MuiTypography-body1 MuiTypography-colorTextSecondary"
+                >
+                  $
+                </p>
+              </div>
+              <input
+                aria-invalid="false"
+                class="MuiInputBase-input MuiFilledInput-input MuiInputBase-inputAdornedStart MuiFilledInput-inputAdornedStart"
+                id="interest8d"
+                name="interest8d"
+                type="text"
+                value=""
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+        >
+          <div
+            class="MuiFormControl-root MuiTextField-root makeStyles-root-18 MuiFormControl-fullWidth"
+            inputmode="numeric"
+          >
+            <label
+              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled"
+              data-shrink="true"
+              for="investmentInterest"
+              id="investmentInterest-label"
+            >
+              Investment interest
+            </label>
+            <div
+              class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedStart MuiFilledInput-adornedStart"
+            >
+              <div
+                class="MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-filled"
+              >
+                <p
+                  class="MuiTypography-root MuiTypography-body1 MuiTypography-colorTextSecondary"
+                >
+                  $
+                </p>
+              </div>
+              <input
+                aria-invalid="false"
+                class="MuiInputBase-input MuiFilledInput-input MuiInputBase-inputAdornedStart MuiFilledInput-inputAdornedStart"
+                id="investmentInterest"
+                name="investmentInterest"
+                type="text"
+                value=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <p>
+        Gifts To Charity
+      </p>
+      <div
+        class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+      >
+        <div
+          class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+        >
+          <div
+            class="MuiFormControl-root MuiTextField-root makeStyles-root-18 MuiFormControl-fullWidth"
+            inputmode="numeric"
+          >
+            <label
+              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled"
+              data-shrink="true"
+              for="charityCashCheck"
+              id="charityCashCheck-label"
+            >
+              Gifts by Cash or Check
+            </label>
+            <div
+              class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedStart MuiFilledInput-adornedStart"
+            >
+              <div
+                class="MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-filled"
+              >
+                <p
+                  class="MuiTypography-root MuiTypography-body1 MuiTypography-colorTextSecondary"
+                >
+                  $
+                </p>
+              </div>
+              <input
+                aria-invalid="false"
+                class="MuiInputBase-input MuiFilledInput-input MuiInputBase-inputAdornedStart MuiFilledInput-inputAdornedStart"
+                id="charityCashCheck"
+                name="charityCashCheck"
+                type="text"
+                value=""
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+        >
+          <div
+            class="MuiFormControl-root MuiTextField-root makeStyles-root-18 MuiFormControl-fullWidth"
+            inputmode="numeric"
+          >
+            <label
+              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled"
+              data-shrink="true"
+              for="charityOther"
+              id="charityOther-label"
+            >
+              Other than Cash or Check (Limit $500)
+            </label>
+            <div
+              class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedStart MuiFilledInput-adornedStart"
+            >
+              <div
+                class="MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-filled"
+              >
+                <p
+                  class="MuiTypography-root MuiTypography-body1 MuiTypography-colorTextSecondary"
+                >
+                  $
+                </p>
+              </div>
+              <input
+                aria-invalid="false"
+                class="MuiInputBase-input MuiFilledInput-input MuiInputBase-inputAdornedStart MuiFilledInput-inputAdornedStart"
+                id="charityOther"
+                name="charityOther"
+                type="text"
+                value=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+`;
+
+exports[`Rendered-form snapshots (major forms/components) OtherInvestments renders a stable DOM 1`] = `
+<div>
+  <h2>
+    Other Investments
+  </h2>
+  <div
+    class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-1 MuiGrid-direction-xs-column"
+  >
+    <div
+      class="MuiGrid-root MuiGrid-item"
+    />
+    <div
+      class="MuiGrid-root MuiGrid-item"
+    />
+    <div
+      class="MuiGrid-root MuiGrid-item"
+    >
+      <div
+        aria-level="1"
+        class="sc-fFejAl eJJIye rdt_TableHeader"
+        role="heading"
+      >
+        <div
+          class="sc-bkkfxM kLJajm"
+        >
+          Assets
+        </div>
+        <div
+          class="sc-fotNUb hiJPBr"
+        >
+          <div
+            class="sc-ksdxTZ HcYno"
+          />
+          <div
+            class="sc-hBURxS bWRTFj"
+          >
+            <button
+              class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary"
+              style="background-color: red;"
+              tabindex="0"
+              type="button"
+            >
+              <span
+                class="MuiButton-label"
+              >
+                Delete
+              </span>
+              <span
+                class="MuiTouchRipple-root"
+              />
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="sc-dlVxUE iafNKc"
+      >
+        <div
+          class="sc-fKVqjq gFDfW"
+        >
+          <div
+            class="sc-bdvuGq dAyYze rdt_Table"
+            role="table"
+          >
+            <div
+              class="sc-iwjedo gwZahm"
+            >
+              <div
+                style="padding: 24px;"
+              >
+                There are no records to display
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <form
+    tabindex="-1"
+  >
+    <div
+      class="makeStyles-buttonList-15"
+    >
+      <button
+        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedSecondary"
+        tabindex="0"
+        type="button"
+      >
+        <span
+          class="MuiButton-label"
+        >
+          Add
+        </span>
+        <span
+          class="MuiTouchRipple-root"
+        />
+      </button>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+  <div
+    class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+  >
+    <div
+      class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+    >
+      <label
+        aria-disabled="false"
+        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary"
+        role="button"
+        tabindex="0"
+      >
+        <span
+          class="MuiButton-label"
+        >
+          Load CSV File
+          <input
+            accept=".*,text"
+            hidden=""
+            type="file"
+          />
+        </span>
+        <span
+          class="MuiTouchRipple-root"
+        />
+      </label>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Rendered-form snapshots (major forms/components) PartnershipIncome renders a stable DOM 1`] = `
+<div>
+  <form
+    tabindex="-1"
+  >
+    <h2>
+      Partnership Income
+    </h2>
+    <p>
+      If you received Schedule K-1 (Form 1065), enter the information here.
+    </p>
+    <div
+      class="makeStyles-buttonList-16"
+    >
+      <button
+        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedSecondary"
+        tabindex="0"
+        type="button"
+      >
+        <span
+          class="MuiButton-label"
+        >
+          Add
+        </span>
+        <span
+          class="MuiTouchRipple-root"
+        />
+      </button>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+`;
+
+exports[`Rendered-form snapshots (major forms/components) Questions renders a stable DOM 1`] = `
+<div>
+  <form
+    tabindex="-1"
+  >
+    <h2>
+      Informational Questions
+    </h2>
+    <p>
+      Based on your prior responses, responses to these questions are required.
+    </p>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <ul
+        class="MuiList-root MuiList-padding"
+      >
+        <li
+          class="MuiListItem-root MuiListItem-gutters"
+        >
+          <div
+            class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+          >
+            <fieldset
+              class="MuiFormControl-root"
+            >
+              <div
+                class="MuiFormGroup-root"
+              >
+                <label
+                  class="MuiFormControlLabel-root"
+                >
+                  <span
+                    aria-disabled="false"
+                    class="MuiButtonBase-root MuiIconButton-root PrivateSwitchBase-root-29 MuiCheckbox-root MuiCheckbox-colorPrimary MuiIconButton-colorPrimary"
+                  >
+                    <span
+                      class="MuiIconButton-label"
+                    >
+                      <input
+                        class="PrivateSwitchBase-input-32"
+                        data-indeterminate="false"
+                        name="CRYPTO"
+                        type="checkbox"
+                        value="false"
+                      />
+                      <svg
+                        aria-hidden="true"
+                        class="MuiSvgIcon-root"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M19 5v14H5V5h14m0-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"
+                        />
+                      </svg>
+                    </span>
+                    <span
+                      class="MuiTouchRipple-root"
+                    />
+                  </span>
+                  <span
+                    class="MuiTypography-root MuiFormControlLabel-label MuiTypography-body1"
+                  >
+                    Do you have any crypto-currency transactions?
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+        </li>
+        <li
+          class="MuiListItem-root MuiListItem-gutters"
+        >
+          <div
+            class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+          >
+            <fieldset
+              class="MuiFormControl-root"
+            >
+              <div
+                class="MuiFormGroup-root"
+              >
+                <label
+                  class="MuiFormControlLabel-root"
+                >
+                  <span
+                    aria-disabled="false"
+                    class="MuiButtonBase-root MuiIconButton-root PrivateSwitchBase-root-29 MuiCheckbox-root MuiCheckbox-colorPrimary MuiIconButton-colorPrimary"
+                  >
+                    <span
+                      class="MuiIconButton-label"
+                    >
+                      <input
+                        class="PrivateSwitchBase-input-32"
+                        data-indeterminate="false"
+                        name="FOREIGN_ACCOUNT_EXISTS"
+                        type="checkbox"
+                        value="false"
+                      />
+                      <svg
+                        aria-hidden="true"
+                        class="MuiSvgIcon-root"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M19 5v14H5V5h14m0-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"
+                        />
+                      </svg>
+                    </span>
+                    <span
+                      class="MuiTouchRipple-root"
+                    />
+                  </span>
+                  <span
+                    class="MuiTypography-root MuiFormControlLabel-label MuiTypography-body1"
+                  >
+                    At any time in this year, did you have a financial interest in or signature authority over a financial account such as a bank account, securities account, or brokerage account) located in a foreign country?
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+        </li>
+        <li
+          class="MuiListItem-root MuiListItem-gutters"
+        >
+          <div
+            class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+          >
+            <fieldset
+              class="MuiFormControl-root"
+            >
+              <div
+                class="MuiFormGroup-root"
+              >
+                <label
+                  class="MuiFormControlLabel-root"
+                >
+                  <span
+                    aria-disabled="false"
+                    class="MuiButtonBase-root MuiIconButton-root PrivateSwitchBase-root-29 MuiCheckbox-root MuiCheckbox-colorPrimary MuiIconButton-colorPrimary"
+                  >
+                    <span
+                      class="MuiIconButton-label"
+                    >
+                      <input
+                        class="PrivateSwitchBase-input-32"
+                        data-indeterminate="false"
+                        name="FOREIGN_TRUST_RELATIONSHIP"
+                        type="checkbox"
+                        value="false"
+                      />
+                      <svg
+                        aria-hidden="true"
+                        class="MuiSvgIcon-root"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M19 5v14H5V5h14m0-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"
+                        />
+                      </svg>
+                    </span>
+                    <span
+                      class="MuiTouchRipple-root"
+                    />
+                  </span>
+                  <span
+                    class="MuiTypography-root MuiFormControlLabel-label MuiTypography-body1"
+                  >
+                    During this tax year, did you receive a distribution from, or were you the grantor of, or a transferor to, a foreign trust?
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+`;
+
+exports[`Rendered-form snapshots (major forms/components) RealEstate renders a stable DOM 1`] = `
+<div>
+  <form
+    tabindex="-1"
+  >
+    <h2>
+      Properties
+    </h2>
+    <ul
+      class="MuiList-root MuiList-dense MuiList-padding"
+    >
+      <div>
+        <li
+          class="MuiListItem-container"
+        >
+          <div
+            class="MuiListItem-root MuiListItem-dense MuiListItem-gutters MuiListItem-secondaryAction"
+          >
+            <div
+              class="MuiListItemIcon-root"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M19 9.3V4h-3v2.6L12 3 2 12h3v8h6v-6h2v6h6v-8h3l-3-2.7zM17 18h-2v-6H9v6H7v-7.81l5-4.5 5 4.5V18z"
+                />
+                <path
+                  d="M10 10h4c0-1.1-.9-2-2-2s-2 .9-2 2z"
+                />
+              </svg>
+            </div>
+            <div
+              class="MuiListItemText-root MuiListItemText-dense MuiListItemText-multiline"
+            >
+              <span
+                class="MuiTypography-root MuiListItemText-primary MuiTypography-body2 MuiTypography-displayBlock"
+              >
+                <strong>
+                  99 Rental Rd
+                </strong>
+              </span>
+              <p
+                class="MuiTypography-root MuiListItemText-secondary MuiTypography-body2 MuiTypography-colorTextSecondary MuiTypography-displayBlock"
+              >
+                <span
+                  class="makeStyles-positive-12"
+                >
+                    $24,000
+                </span>
+              </p>
+            </div>
+            <div
+              class="MuiListItemIcon-root"
+            >
+              <button
+                aria-label="edit"
+                class="MuiButtonBase-root MuiIconButton-root MuiIconButton-edgeEnd"
+                tabindex="0"
+                type="button"
+              >
+                <span
+                  class="MuiIconButton-label"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="MuiSvgIcon-root"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34a.9959.9959 0 00-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"
+                    />
+                  </svg>
+                </span>
+                <span
+                  class="MuiTouchRipple-root"
+                />
+              </button>
+            </div>
+          </div>
+          <div
+            class="MuiListItemSecondaryAction-root"
+          >
+            <button
+              aria-label="delete"
+              class="MuiButtonBase-root MuiIconButton-root MuiIconButton-edgeEnd"
+              tabindex="0"
+              type="button"
+            >
+              <span
+                class="MuiIconButton-label"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z"
+                  />
+                </svg>
+              </span>
+              <span
+                class="MuiTouchRipple-root"
+              />
+            </button>
+          </div>
+        </li>
+      </div>
+    </ul>
+    <div
+      class="makeStyles-buttonList-14"
+    >
+      <button
+        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedSecondary"
+        tabindex="0"
+        type="button"
+      >
+        <span
+          class="MuiButton-label"
+        >
+          Add
+        </span>
+        <span
+          class="MuiTouchRipple-root"
+        />
+      </button>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+`;
+
+exports[`Rendered-form snapshots (major forms/components) RefundBankAccount renders a stable DOM 1`] = `
+<div>
+  <form
+    tabindex="-1"
+  >
+    <h2>
+      Refund Information
+    </h2>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="MuiFormControl-root MuiTextField-root makeStyles-root-33 MuiFormControl-fullWidth"
+          inputmode="numeric"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled MuiFormLabel-filled"
+            data-shrink="true"
+            for="routingNumber"
+            id="routingNumber-label"
+          >
+            Bank Routing number
+          </label>
+          <div
+            class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl"
+          >
+            <input
+              aria-invalid="false"
+              class="MuiInputBase-input MuiFilledInput-input"
+              id="routingNumber"
+              name="routingNumber"
+              type="text"
+              value="031005503"
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="MuiFormControl-root MuiTextField-root makeStyles-root-33 MuiFormControl-fullWidth"
+          inputmode="numeric"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled MuiFormLabel-filled"
+            data-shrink="true"
+            for="accountNumber"
+            id="accountNumber-label"
+          >
+            Bank Account number
+          </label>
+          <div
+            class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl"
+          >
+            <input
+              aria-invalid="false"
+              class="MuiInputBase-input MuiFilledInput-input"
+              id="accountNumber"
+              name="accountNumber"
+              type="text"
+              value="528993284"
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="makeStyles-root-33"
+        >
+          <fieldset
+            class="MuiFormControl-root"
+          >
+            <label
+              class="MuiFormLabel-root"
+            >
+              Account Type
+            </label>
+            <div
+              class="MuiFormGroup-root"
+              role="radiogroup"
+            >
+              <label
+                class="MuiFormControlLabel-root"
+              >
+                <span
+                  aria-disabled="false"
+                  class="MuiButtonBase-root MuiIconButton-root PrivateSwitchBase-root-34 MuiRadio-root MuiRadio-colorPrimary PrivateSwitchBase-checked-35 Mui-checked MuiIconButton-colorPrimary"
+                >
+                  <span
+                    class="MuiIconButton-label"
+                  >
+                    <input
+                      checked=""
+                      class="PrivateSwitchBase-input-37"
+                      name="accountType"
+                      type="radio"
+                      value="checking"
+                    />
+                    <div
+                      class="PrivateRadioButtonIcon-root-38 PrivateRadioButtonIcon-checked-40"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        class="MuiSvgIcon-root"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"
+                        />
+                      </svg>
+                      <svg
+                        aria-hidden="true"
+                        class="MuiSvgIcon-root PrivateRadioButtonIcon-layer-39"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M8.465 8.465C9.37 7.56 10.62 7 12 7C14.76 7 17 9.24 17 12C17 13.38 16.44 14.63 15.535 15.535C14.63 16.44 13.38 17 12 17C9.24 17 7 14.76 7 12C7 10.62 7.56 9.37 8.465 8.465Z"
+                        />
+                      </svg>
+                    </div>
+                  </span>
+                  <span
+                    class="MuiTouchRipple-root"
+                  />
+                </span>
+                <span
+                  class="MuiTypography-root MuiFormControlLabel-label MuiTypography-body1"
+                >
+                  Checking
+                </span>
+              </label>
+              <label
+                class="MuiFormControlLabel-root"
+              >
+                <span
+                  aria-disabled="false"
+                  class="MuiButtonBase-root MuiIconButton-root PrivateSwitchBase-root-34 MuiRadio-root MuiRadio-colorPrimary MuiIconButton-colorPrimary"
+                >
+                  <span
+                    class="MuiIconButton-label"
+                  >
+                    <input
+                      class="PrivateSwitchBase-input-37"
+                      name="accountType"
+                      type="radio"
+                      value="savings"
+                    />
+                    <div
+                      class="PrivateRadioButtonIcon-root-38"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        class="MuiSvgIcon-root"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"
+                        />
+                      </svg>
+                      <svg
+                        aria-hidden="true"
+                        class="MuiSvgIcon-root PrivateRadioButtonIcon-layer-39"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M8.465 8.465C9.37 7.56 10.62 7 12 7C14.76 7 17 9.24 17 12C17 13.38 16.44 14.63 15.535 15.535C14.63 16.44 13.38 17 12 17C9.24 17 7 14.76 7 12C7 10.62 7.56 9.37 8.465 8.465Z"
+                        />
+                      </svg>
+                    </div>
+                  </span>
+                  <span
+                    class="MuiTouchRipple-root"
+                  />
+                </span>
+                <span
+                  class="MuiTypography-root MuiFormControlLabel-label MuiTypography-body1"
+                >
+                  Savings
+                </span>
+              </label>
+            </div>
+          </fieldset>
+        </div>
+      </div>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+`;
+
+exports[`Rendered-form snapshots (major forms/components) StockOptions renders a stable DOM 1`] = `
+<div>
+  <form
+    tabindex="-1"
+  >
+    <h2>
+      Stock Options
+    </h2>
+    <p>
+      If you received Form 3921, enter the information here.
+    </p>
+    <div
+      class="makeStyles-buttonList-17"
+    >
+      <button
+        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedSecondary"
+        tabindex="0"
+        type="button"
+      >
+        <span
+          class="MuiButton-label"
+        >
+          Add
+        </span>
+        <span
+          class="MuiTouchRipple-root"
+        />
+      </button>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+`;
+
+exports[`Rendered-form snapshots (major forms/components) TaxPayer renders a stable DOM 1`] = `
+<div>
+  <form
+    tabindex="-1"
+  >
+    <h2>
+      Primary Taxpayer Information
+    </h2>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="MuiFormControl-root MuiTextField-root makeStyles-root-1 MuiFormControl-fullWidth"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled MuiFormLabel-filled"
+            data-shrink="true"
+            for="firstName"
+            id="firstName-label"
+          >
+            First Name and Initial
+          </label>
+          <div
+            class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl"
+          >
+            <input
+              aria-invalid="false"
+              class="MuiInputBase-input MuiFilledInput-input"
+              id="firstName"
+              name="firstName"
+              type="text"
+              value="Pat"
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="MuiFormControl-root MuiTextField-root makeStyles-root-1 MuiFormControl-fullWidth"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled MuiFormLabel-filled"
+            data-shrink="true"
+            for="lastName"
+            id="lastName-label"
+          >
+            Last Name
+          </label>
+          <div
+            class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl"
+          >
+            <input
+              aria-invalid="false"
+              class="MuiInputBase-input MuiFilledInput-input"
+              id="lastName"
+              name="lastName"
+              type="text"
+              value="Taxpayer"
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="MuiFormControl-root MuiTextField-root makeStyles-root-1 MuiFormControl-fullWidth"
+          inputmode="numeric"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled MuiFormLabel-filled"
+            data-shrink="true"
+            for="ssid"
+            id="ssid-label"
+          >
+            SSN / TIN
+          </label>
+          <div
+            class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl"
+          >
+            <input
+              aria-invalid="false"
+              class="MuiInputBase-input MuiFilledInput-input"
+              id="ssid"
+              name="ssid"
+              type="text"
+              value="111-11-1111"
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <fieldset
+          class="MuiFormControl-root"
+        >
+          <div
+            class="MuiFormGroup-root"
+          >
+            <label
+              class="MuiFormControlLabel-root"
+            >
+              <span
+                aria-disabled="false"
+                class="MuiButtonBase-root MuiIconButton-root PrivateSwitchBase-root-2 MuiCheckbox-root MuiCheckbox-colorPrimary MuiIconButton-colorPrimary"
+              >
+                <span
+                  class="MuiIconButton-label"
+                >
+                  <input
+                    class="PrivateSwitchBase-input-5"
+                    data-indeterminate="false"
+                    name="isBlind"
+                    type="checkbox"
+                    value="false"
+                  />
+                  <svg
+                    aria-hidden="true"
+                    class="MuiSvgIcon-root"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M19 5v14H5V5h14m0-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"
+                    />
+                  </svg>
+                </span>
+                <span
+                  class="MuiTouchRipple-root"
+                />
+              </span>
+              <span
+                class="MuiTypography-root MuiFormControlLabel-label MuiTypography-body1"
+              >
+                Is this person blind?
+              </span>
+            </label>
+          </div>
+        </fieldset>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="makeStyles-root-1"
+        >
+          <fieldset
+            class="MuiFormControl-root"
+          >
+            <div
+              class="MuiFormControl-root MuiTextField-root"
+              data-testid="dateOfBirth"
+            >
+              <label
+                class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled MuiFormLabel-filled"
+                data-shrink="true"
+              >
+                Date of Birth
+              </label>
+              <div
+                class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-formControl MuiInputBase-adornedEnd MuiFilledInput-adornedEnd"
+              >
+                <input
+                  aria-invalid="false"
+                  class="MuiInputBase-input MuiFilledInput-input MuiInputBase-inputAdornedEnd MuiFilledInput-inputAdornedEnd"
+                  placeholder="mm/dd/yyyy"
+                  type="text"
+                  value="06/15/1985"
+                />
+                <div
+                  class="MuiInputAdornment-root MuiInputAdornment-positionEnd MuiInputAdornment-filled"
+                >
+                  <button
+                    class="MuiButtonBase-root MuiIconButton-root"
+                    tabindex="0"
+                    type="button"
+                  >
+                    <span
+                      class="MuiIconButton-label"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        class="MuiSvgIcon-root"
+                        focusable="false"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"
+                        />
+                        <path
+                          d="M0 0h24v24H0z"
+                          fill="none"
+                        />
+                      </svg>
+                    </span>
+                    <span
+                      class="MuiTouchRipple-root"
+                    />
+                  </button>
+                </div>
+              </div>
+              
+            </div>
+          </fieldset>
+        </div>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="MuiFormControl-root MuiTextField-root makeStyles-root-1 MuiFormControl-fullWidth"
+          inputmode="numeric"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled MuiFormLabel-filled"
+            data-shrink="true"
+            for="contactPhoneNumber"
+            id="contactPhoneNumber-label"
+          >
+            Contact phone number
+          </label>
+          <div
+            class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl"
+          >
+            <input
+              aria-invalid="false"
+              class="MuiInputBase-input MuiFilledInput-input"
+              id="contactPhoneNumber"
+              name="contactPhoneNumber"
+              type="text"
+              value="(___) ___-____"
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="MuiFormControl-root MuiTextField-root makeStyles-root-1 MuiFormControl-fullWidth"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled"
+            data-shrink="true"
+            for="contactEmail"
+            id="contactEmail-label"
+          >
+            Contact email address
+          </label>
+          <div
+            class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl"
+          >
+            <input
+              aria-invalid="false"
+              class="MuiInputBase-input MuiFilledInput-input"
+              id="contactEmail"
+              name="contactEmail"
+              type="text"
+              value=""
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <fieldset
+          class="MuiFormControl-root"
+        >
+          <div
+            class="MuiFormGroup-root"
+          >
+            <label
+              class="MuiFormControlLabel-root"
+            >
+              <span
+                aria-disabled="false"
+                class="MuiButtonBase-root MuiIconButton-root PrivateSwitchBase-root-2 MuiCheckbox-root MuiCheckbox-colorPrimary MuiIconButton-colorPrimary"
+              >
+                <span
+                  class="MuiIconButton-label"
+                >
+                  <input
+                    class="PrivateSwitchBase-input-5"
+                    data-indeterminate="false"
+                    name="isTaxpayerDependent"
+                    type="checkbox"
+                    value="false"
+                  />
+                  <svg
+                    aria-hidden="true"
+                    class="MuiSvgIcon-root"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M19 5v14H5V5h14m0-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"
+                    />
+                  </svg>
+                </span>
+                <span
+                  class="MuiTouchRipple-root"
+                />
+              </span>
+              <span
+                class="MuiTypography-root MuiFormControlLabel-label MuiTypography-body1"
+              >
+                Check if you are a dependent
+              </span>
+            </label>
+          </div>
+        </fieldset>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="MuiFormControl-root MuiTextField-root makeStyles-root-1 MuiFormControl-fullWidth"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled MuiFormLabel-filled"
+            data-shrink="true"
+            for="address.address"
+            id="address.address-label"
+          >
+            Address
+          </label>
+          <div
+            class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl"
+          >
+            <input
+              aria-invalid="false"
+              class="MuiInputBase-input MuiFilledInput-input"
+              id="address.address"
+              name="address.address"
+              type="text"
+              value="123 Main St"
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="MuiFormControl-root MuiTextField-root makeStyles-root-1 MuiFormControl-fullWidth"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled"
+            data-shrink="true"
+            for="address.aptNo"
+            id="address.aptNo-label"
+          >
+            Unit No
+          </label>
+          <div
+            class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl"
+          >
+            <input
+              aria-invalid="false"
+              class="MuiInputBase-input MuiFilledInput-input"
+              id="address.aptNo"
+              name="address.aptNo"
+              type="text"
+              value=""
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="MuiFormControl-root MuiTextField-root makeStyles-root-1 MuiFormControl-fullWidth"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled MuiFormLabel-filled"
+            data-shrink="true"
+            for="address.city"
+            id="address.city-label"
+          >
+            City
+          </label>
+          <div
+            class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl"
+          >
+            <input
+              aria-invalid="false"
+              class="MuiInputBase-input MuiFilledInput-input"
+              id="address.city"
+              name="address.city"
+              type="text"
+              value="Livermore"
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <fieldset
+          class="MuiFormControl-root"
+        >
+          <div
+            class="MuiFormGroup-root"
+          >
+            <label
+              class="MuiFormControlLabel-root"
+            >
+              <span
+                aria-disabled="false"
+                class="MuiButtonBase-root MuiIconButton-root PrivateSwitchBase-root-2 MuiCheckbox-root MuiCheckbox-colorPrimary MuiIconButton-colorPrimary"
+              >
+                <span
+                  class="MuiIconButton-label"
+                >
+                  <input
+                    class="PrivateSwitchBase-input-5"
+                    data-indeterminate="false"
+                    name="isForeignCountry"
+                    type="checkbox"
+                    value="false"
+                  />
+                  <svg
+                    aria-hidden="true"
+                    class="MuiSvgIcon-root"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M19 5v14H5V5h14m0-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"
+                    />
+                  </svg>
+                </span>
+                <span
+                  class="MuiTouchRipple-root"
+                />
+              </span>
+              <span
+                class="MuiTypography-root MuiFormControlLabel-label MuiTypography-body1"
+              >
+                Do you have a foreign address?
+              </span>
+            </label>
+          </div>
+        </fieldset>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="MuiFormControl-root MuiTextField-root makeStyles-root-1 MuiFormControl-fullWidth"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled MuiFormLabel-filled"
+            data-shrink="true"
+            for="address.state"
+            id="address.state-label"
+          >
+            State
+          </label>
+          <div
+            class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl"
+          >
+            <select
+              aria-invalid="false"
+              class="MuiSelect-root MuiSelect-select MuiSelect-filled MuiInputBase-input MuiFilledInput-input"
+              id="address.state"
+              name="address.state"
+            >
+              <option
+                value=""
+              />
+              <option
+                value="AL"
+              >
+                AL - Alabama
+              </option>
+              <option
+                value="AK"
+              >
+                AK - Alaska
+              </option>
+              <option
+                value="AZ"
+              >
+                AZ - Arizona
+              </option>
+              <option
+                value="AR"
+              >
+                AR - Arkansas
+              </option>
+              <option
+                value="CA"
+              >
+                CA - California
+              </option>
+              <option
+                value="CO"
+              >
+                CO - Colorado
+              </option>
+              <option
+                value="CT"
+              >
+                CT - Connecticut
+              </option>
+              <option
+                value="DE"
+              >
+                DE - Delaware
+              </option>
+              <option
+                value="FL"
+              >
+                FL - Florida
+              </option>
+              <option
+                value="GA"
+              >
+                GA - Georgia
+              </option>
+              <option
+                value="HI"
+              >
+                HI - Hawaii
+              </option>
+              <option
+                value="ID"
+              >
+                ID - Idaho
+              </option>
+              <option
+                value="IL"
+              >
+                IL - Illinois
+              </option>
+              <option
+                value="IN"
+              >
+                IN - Indiana
+              </option>
+              <option
+                value="IA"
+              >
+                IA - Iowa
+              </option>
+              <option
+                value="KS"
+              >
+                KS - Kansas
+              </option>
+              <option
+                value="KY"
+              >
+                KY - Kentucky
+              </option>
+              <option
+                value="LA"
+              >
+                LA - Louisiana
+              </option>
+              <option
+                value="ME"
+              >
+                ME - Maine
+              </option>
+              <option
+                value="MD"
+              >
+                MD - Maryland
+              </option>
+              <option
+                value="MA"
+              >
+                MA - Massachusetts
+              </option>
+              <option
+                value="MI"
+              >
+                MI - Michigan
+              </option>
+              <option
+                value="MN"
+              >
+                MN - Minnesota
+              </option>
+              <option
+                value="MS"
+              >
+                MS - Mississippi
+              </option>
+              <option
+                value="MO"
+              >
+                MO - Missouri
+              </option>
+              <option
+                value="MT"
+              >
+                MT - Montana
+              </option>
+              <option
+                value="NE"
+              >
+                NE - Nebraska
+              </option>
+              <option
+                value="NV"
+              >
+                NV - Nevada
+              </option>
+              <option
+                value="NH"
+              >
+                NH - New Hampshire
+              </option>
+              <option
+                value="NJ"
+              >
+                NJ - New Jersey
+              </option>
+              <option
+                value="NM"
+              >
+                NM - New Mexico
+              </option>
+              <option
+                value="NY"
+              >
+                NY - New York
+              </option>
+              <option
+                value="NC"
+              >
+                NC - North Carolina
+              </option>
+              <option
+                value="ND"
+              >
+                ND - North Dakota
+              </option>
+              <option
+                value="OH"
+              >
+                OH - Ohio
+              </option>
+              <option
+                value="OK"
+              >
+                OK - Oklahoma
+              </option>
+              <option
+                value="OR"
+              >
+                OR - Oregon
+              </option>
+              <option
+                value="PA"
+              >
+                PA - Pennsylvania
+              </option>
+              <option
+                value="RI"
+              >
+                RI - Rhode Island
+              </option>
+              <option
+                value="SC"
+              >
+                SC - South Carolina
+              </option>
+              <option
+                value="SD"
+              >
+                SD - South Dakota
+              </option>
+              <option
+                value="TN"
+              >
+                TN - Tennessee
+              </option>
+              <option
+                value="TX"
+              >
+                TX - Texas
+              </option>
+              <option
+                value="UT"
+              >
+                UT - Utah
+              </option>
+              <option
+                value="VT"
+              >
+                VT - Vermont
+              </option>
+              <option
+                value="VA"
+              >
+                VA - Virginia
+              </option>
+              <option
+                value="WA"
+              >
+                WA - Washington
+              </option>
+              <option
+                value="WV"
+              >
+                WV - West Virginia
+              </option>
+              <option
+                value="WI"
+              >
+                WI - Wisconsin
+              </option>
+              <option
+                value="WY"
+              >
+                WY - Wyoming
+              </option>
+              <option
+                value="DC"
+              >
+                DC - District of Columbia
+              </option>
+            </select>
+            <svg
+              aria-hidden="true"
+              class="MuiSvgIcon-root MuiSelect-icon MuiSelect-iconFilled"
+              focusable="false"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M7 10l5 5 5-5z"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="MuiFormControl-root MuiTextField-root makeStyles-root-1 MuiFormControl-fullWidth"
+          inputmode="numeric"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled MuiFormLabel-filled"
+            data-shrink="true"
+            for="address.zip"
+            id="address.zip-label"
+          >
+            Zip
+          </label>
+          <div
+            class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl"
+          >
+            <input
+              aria-invalid="false"
+              class="MuiInputBase-input MuiFilledInput-input"
+              id="address.zip"
+              name="address.zip"
+              type="text"
+              value="94550-____"
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12"
+      >
+        <div
+          class="MuiFormControl-root MuiTextField-root makeStyles-root-1 MuiFormControl-fullWidth"
+        >
+          <label
+            class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-filled MuiFormLabel-filled"
+            data-shrink="true"
+            for="stateResidency"
+            id="stateResidency-label"
+          >
+            Residency State
+          </label>
+          <div
+            class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-fullWidth MuiInputBase-formControl"
+          >
+            <select
+              aria-invalid="false"
+              class="MuiSelect-root MuiSelect-select MuiSelect-filled MuiInputBase-input MuiFilledInput-input"
+              id="stateResidency"
+              name="stateResidency"
+            >
+              <option
+                value=""
+              />
+              <option
+                value="AL"
+              >
+                AL - Alabama
+              </option>
+              <option
+                value="AK"
+              >
+                AK - Alaska
+              </option>
+              <option
+                value="AZ"
+              >
+                AZ - Arizona
+              </option>
+              <option
+                value="AR"
+              >
+                AR - Arkansas
+              </option>
+              <option
+                value="CA"
+              >
+                CA - California
+              </option>
+              <option
+                value="CO"
+              >
+                CO - Colorado
+              </option>
+              <option
+                value="CT"
+              >
+                CT - Connecticut
+              </option>
+              <option
+                value="DE"
+              >
+                DE - Delaware
+              </option>
+              <option
+                value="FL"
+              >
+                FL - Florida
+              </option>
+              <option
+                value="GA"
+              >
+                GA - Georgia
+              </option>
+              <option
+                value="HI"
+              >
+                HI - Hawaii
+              </option>
+              <option
+                value="ID"
+              >
+                ID - Idaho
+              </option>
+              <option
+                value="IL"
+              >
+                IL - Illinois
+              </option>
+              <option
+                value="IN"
+              >
+                IN - Indiana
+              </option>
+              <option
+                value="IA"
+              >
+                IA - Iowa
+              </option>
+              <option
+                value="KS"
+              >
+                KS - Kansas
+              </option>
+              <option
+                value="KY"
+              >
+                KY - Kentucky
+              </option>
+              <option
+                value="LA"
+              >
+                LA - Louisiana
+              </option>
+              <option
+                value="ME"
+              >
+                ME - Maine
+              </option>
+              <option
+                value="MD"
+              >
+                MD - Maryland
+              </option>
+              <option
+                value="MA"
+              >
+                MA - Massachusetts
+              </option>
+              <option
+                value="MI"
+              >
+                MI - Michigan
+              </option>
+              <option
+                value="MN"
+              >
+                MN - Minnesota
+              </option>
+              <option
+                value="MS"
+              >
+                MS - Mississippi
+              </option>
+              <option
+                value="MO"
+              >
+                MO - Missouri
+              </option>
+              <option
+                value="MT"
+              >
+                MT - Montana
+              </option>
+              <option
+                value="NE"
+              >
+                NE - Nebraska
+              </option>
+              <option
+                value="NV"
+              >
+                NV - Nevada
+              </option>
+              <option
+                value="NH"
+              >
+                NH - New Hampshire
+              </option>
+              <option
+                value="NJ"
+              >
+                NJ - New Jersey
+              </option>
+              <option
+                value="NM"
+              >
+                NM - New Mexico
+              </option>
+              <option
+                value="NY"
+              >
+                NY - New York
+              </option>
+              <option
+                value="NC"
+              >
+                NC - North Carolina
+              </option>
+              <option
+                value="ND"
+              >
+                ND - North Dakota
+              </option>
+              <option
+                value="OH"
+              >
+                OH - Ohio
+              </option>
+              <option
+                value="OK"
+              >
+                OK - Oklahoma
+              </option>
+              <option
+                value="OR"
+              >
+                OR - Oregon
+              </option>
+              <option
+                value="PA"
+              >
+                PA - Pennsylvania
+              </option>
+              <option
+                value="RI"
+              >
+                RI - Rhode Island
+              </option>
+              <option
+                value="SC"
+              >
+                SC - South Carolina
+              </option>
+              <option
+                value="SD"
+              >
+                SD - South Dakota
+              </option>
+              <option
+                value="TN"
+              >
+                TN - Tennessee
+              </option>
+              <option
+                value="TX"
+              >
+                TX - Texas
+              </option>
+              <option
+                value="UT"
+              >
+                UT - Utah
+              </option>
+              <option
+                value="VT"
+              >
+                VT - Vermont
+              </option>
+              <option
+                value="VA"
+              >
+                VA - Virginia
+              </option>
+              <option
+                value="WA"
+              >
+                WA - Washington
+              </option>
+              <option
+                value="WV"
+              >
+                WV - West Virginia
+              </option>
+              <option
+                value="WI"
+              >
+                WI - Wisconsin
+              </option>
+              <option
+                value="WY"
+              >
+                WY - Wyoming
+              </option>
+              <option
+                value="DC"
+              >
+                DC - District of Columbia
+              </option>
+            </select>
+            <svg
+              aria-hidden="true"
+              class="MuiSvgIcon-root MuiSelect-icon MuiSelect-iconFilled"
+              focusable="false"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M7 10l5 5 5-5z"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+`;
+
+exports[`Rendered-form snapshots (major forms/components) W2JobInfo renders a stable DOM 1`] = `
+<div>
+  <form
+    tabindex="-1"
+  >
+    <h2>
+      Job Information
+    </h2>
+    <ul
+      class="MuiList-root MuiList-dense MuiList-padding"
+    >
+      <div>
+        <h2>
+          Pat
+          ' W2s
+        </h2>
+        <li
+          class="MuiListItem-container"
+        >
+          <div
+            class="MuiListItem-root MuiListItem-dense MuiListItem-gutters MuiListItem-secondaryAction"
+          >
+            <div
+              class="MuiListItemIcon-root"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z"
+                />
+              </svg>
+            </div>
+            <div
+              class="MuiListItemText-root MuiListItemText-dense MuiListItemText-multiline"
+            >
+              <span
+                class="MuiTypography-root MuiListItemText-primary MuiTypography-body2 MuiTypography-displayBlock"
+              >
+                <strong>
+                  Acme Corp
+                </strong>
+              </span>
+              <p
+                class="MuiTypography-root MuiListItemText-secondary MuiTypography-body2 MuiTypography-colorTextSecondary MuiTypography-displayBlock"
+              >
+                <span>
+                  Income: 
+                  <span
+                    class="makeStyles-positive-6"
+                  >
+                      $90,000
+                  </span>
+                </span>
+              </p>
+            </div>
+            <div
+              class="MuiListItemIcon-root"
+            >
+              <button
+                aria-label="edit"
+                class="MuiButtonBase-root MuiIconButton-root MuiIconButton-edgeEnd"
+                tabindex="0"
+                type="button"
+              >
+                <span
+                  class="MuiIconButton-label"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="MuiSvgIcon-root"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34a.9959.9959 0 00-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"
+                    />
+                  </svg>
+                </span>
+                <span
+                  class="MuiTouchRipple-root"
+                />
+              </button>
+            </div>
+          </div>
+          <div
+            class="MuiListItemSecondaryAction-root"
+          >
+            <button
+              aria-label="delete"
+              class="MuiButtonBase-root MuiIconButton-root MuiIconButton-edgeEnd"
+              tabindex="0"
+              type="button"
+            >
+              <span
+                class="MuiIconButton-label"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z"
+                  />
+                </svg>
+              </span>
+              <span
+                class="MuiTouchRipple-root"
+              />
+            </button>
+          </div>
+        </li>
+      </div>
+    </ul>
+    <div
+      class="makeStyles-buttonList-8"
+    >
+      <button
+        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedSecondary"
+        tabindex="0"
+        type="button"
+      >
+        <span
+          class="MuiButton-label"
+        >
+          Add
+        </span>
+        <span
+          class="MuiTouchRipple-root"
+        />
+      </button>
+    </div>
+    <div
+      class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2"
+    >
+      <div
+        class="MuiGrid-root MuiGrid-item"
+      >
+        <button
+          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-fullWidth"
+          name="submit"
+          tabindex="0"
+          type="submit"
+        >
+          <span
+            class="MuiButton-label"
+          >
+            Save and Continue
+          </span>
+          <span
+            class="MuiTouchRipple-root"
+          />
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+`;
