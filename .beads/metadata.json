@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "UsTaxes",
+  "project_id": "14b86765-3ee1-4e76-ab27-cb2939227400"
+}
